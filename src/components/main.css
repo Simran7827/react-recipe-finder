@@ -325,3 +325,10 @@ p{
 }
 
  
+@media (max-width: 768px) {
+  h1 { font-size: 60px; letter-spacing: 5px; }
+  h3 { font-size: 20px; }
+  #chef { max-width: 300px; }
+  #head, #head1 { font-size: 32px; }
+  #summary { font-size: 18px; }
+}

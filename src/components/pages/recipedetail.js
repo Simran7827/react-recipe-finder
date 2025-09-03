@@ -32,7 +32,7 @@ const RecipeDetail = () => {
 
   return (
     <>
-  <button onClick={() => navigate('/')} id="bh">Back to home</button>
+  <button onClick={() => navigate(-1)} id="bh"> 🔙 Back</button>
   
 
     <div className="recipe-detail">

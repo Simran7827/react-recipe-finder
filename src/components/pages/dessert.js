@@ -166,7 +166,7 @@ const DessertPage = () => {
   const navigate = useNavigate();
   return (
     <>
-  <button id="bh" onClick={() => navigate('/')}>Back to home</button>
+  <button id="bh" onClick={() => navigate(-1)}> 🔙 Back</button>
 
     <div className="app">
       <h1>Dessert </h1>
