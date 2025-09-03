@@ -23,6 +23,7 @@ import { meatRecipes } from "./pages/meat";
 import { chocolateRecipes } from "./pages/choco";
 import { sandwichRecipes } from "./pages/sandwich";
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 function Main() {
   const allRecipes = [
     ...recipes,
@@ -32,6 +33,7 @@ function Main() {
     ...meatRecipes,
     ...dessertRecipes
   ];
+   const navigate = useNavigate();
   const [searchTerm, setSearchTerm] = useState("");
   const filteredRecipes = allRecipes.filter(recipe =>
     recipe.title.toLowerCase().includes(searchTerm.toLowerCase())
@@ -64,11 +66,10 @@ function Main() {
        
     
       
-        <div id="two">
-   
-        <Link to="/breakfast">
-        <img id='bf' src={breakfast} alt="Breakfast" />
-      </Link>
+       <div id="two">
+  <Link to="/breakfast">
+    <img id='bf' src={breakfast} alt="Breakfast" />
+  </Link>
       <Link to="/vegan">
         <img id='bf' src={vegan} alt="Vegan" />
       </Link>
@@ -114,7 +115,7 @@ function Main() {
         Say goodbye to endless scrolling and hello to personalized <br/>
         perfection!
         </p>
-        <button id="bt">Discover Your Taste</button>
+        <button id="bt" onClick={()=>navigate('/find-taste')}>Discover Your Taste</button>
         </div>
         <div id="five">
         <p id='small'>Community</p>
@@ -125,7 +126,7 @@ function Main() {
         exchange tips with like-minded food enthusiasts. Together, <br/>
         we make cooking an art
          </p>
-        <button id="bt">Join Our Cullinary Community</button>
+        <button id="bt" onClick={()=>navigate('/community')}>Join Our Cullinary Community</button>
         </div>  
           <div id="six">
           <p id='small'>Challenges</p>
@@ -135,7 +136,7 @@ function Main() {
           challenges, earn badges, and unlock rewards. It's not just about cooking;<br/>
            it's about cooking with a purpose!
            </p>
-        <button id="bt">Take Cooking Challenges</button>
+        <button id="bt" onClick={()=>navigate('/challenge')}>Take Cooking Challenges</button>
         </div>
            <div id="seven"> 
            <p id="small">Ingredient Substitutions</p>
@@ -144,7 +145,7 @@ function Main() {
            swaps to accommodate your preferences and what you have on hand. No <br/>
            more last-minute grocery runs!
             </p>
-        <button id="bt">Cook With What You Have</button>
+        <button id="bt" onClick={()=>navigate('/cook-with-what-you-have')}>Cook With What You Have</button>
         </div>
           <div id="eight"> 
           <p id="head1">Customer's Choice</p>

@@ -14,6 +14,10 @@ import BF from './components/pages/bf';
 import SandwichPage from './components/pages/sandwich';
 import ChocolatePage from './components/pages/choco';
 import DessertPage from './components/pages/dessert';
+import JoinCommunity from './components/pages/static/joincom';
+import FindTaste from './components/pages/static/findtaste';
+import CookWithWhatYouHave from './components/pages/static/cookwith';
+import CookingChallenge from './components/pages/static/takechallenge';
 
 
 function App() {
@@ -28,6 +32,11 @@ function App() {
         <Route path='/sandwich' element={<SandwichPage/>}/>
         <Route path='/chocolate' element={<ChocolatePage/>}/>
         <Route path='/dessert' element={<DessertPage/>}/>
+        <Route path="/community" element={<JoinCommunity />} />
+           <Route path="/find-taste" element={<FindTaste />} />
+         <Route path="/challenge" element={<CookingChallenge/>} />
+       <Route path="/cook-with-what-you-have" element={<CookWithWhatYouHave/>} />
+
         
         
   
